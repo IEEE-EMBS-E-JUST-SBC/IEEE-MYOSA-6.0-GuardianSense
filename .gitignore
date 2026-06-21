@@ -1,0 +1,23 @@
+# Build artifacts
+*.o
+*.elf
+*.bin
+build/
+.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ml/models/*.h5
+ml/models/*.tflite
+ml/training/datasets/
+
+# Secrets
+firmware/GuardianSense/config.h
+
+# OS
+.DS_Store
+Thumbs.db
